@@ -1,8 +1,8 @@
-import alchemy.elements
 from alchemy.elements import create_water
 from alchemy.potions import healing_potion as heal
 from alchemy.elements import create_fire, create_earth
 from alchemy.potions import strength_potion
+
 
 def main():
     print("=== Import Transmutation Mastery ===\n")
@@ -25,4 +25,4 @@ def main():
 
 
 if __name__ == "__main__":
-	main()
+    main()

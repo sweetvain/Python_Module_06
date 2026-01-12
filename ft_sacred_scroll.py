@@ -1,6 +1,7 @@
 import alchemy
 import alchemy.elements
 
+
 def main():
     print("=== Sacred Scroll Mastery ===\n")
 
@@ -21,18 +22,17 @@ def main():
     try:
         alchemy.create_earth()
     except AttributeError:
-        print(f"alchemy.create_earth(): AttributeError - not exposed")
-    
+        print("alchemy.create_earth(): AttributeError - not exposed")
+
     try:
         alchemy.create_air()
     except AttributeError:
-        print(f"alchemy.create_air(): AttributeError - not exposed")
+        print("alchemy.create_air(): AttributeError - not exposed")
 
     print("\nPackage metadata:")
     print(f"Version: {alchemy.__version__}")
     print(f"Author: {alchemy.__author__}")
-    
 
 
 if __name__ == "__main__":
-	main()
+    main()

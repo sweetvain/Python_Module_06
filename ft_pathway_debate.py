@@ -2,6 +2,7 @@ import alchemy.transmutation
 from alchemy.transmutation.basic import lead_to_gold, stone_to_gem
 from alchemy.transmutation.advanced import philosophers_stone, elixir_of_life
 
+
 def main():
     print("=== Pathway Debate Mastery ===\n")
 
@@ -16,7 +17,8 @@ def main():
     print("Testing Package Access:")
     print(f"alchemy.transmutation.lead_to_gold(): "
           f"{alchemy.transmutation.lead_to_gold()}")
-    print(f"alchemy.transmutation.philosophers_stone(): {philosophers_stone()}")
+    print(f"alchemy.transmutation.philosophers_stone(): "
+          f"{philosophers_stone()}")
 
     print("\nBoth pathways work! Absolute: clear, Relative: concise")
 
